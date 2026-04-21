@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GASPERETY admin panel for numbers, orders, and reservation monitoring." />
+  <title>Admin Panel | GASPERETY</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="container section">
+    <h1>ADMIN PANEL</h1>
+    <div id="adminStats" class="row"></div>
+
+    <form id="statusForm" class="auth-form panel" style="margin-top: 1rem;">
+      <input id="targetNumber" type="number" min="1" max="1000" placeholder="Number (1-1000)" required />
+      <select id="targetStatus">
+        <option value="free">free</option>
+        <option value="reserved">reserved</option>
+        <option value="sold">sold</option>
+      </select>
+      <button class="btn primary">Update Number Status</button>
+      <div id="adminFeedback"></div>
+    </form>
+
+    <h3 class="gold">Recent Orders</h3>
+    <div id="adminOrders" class="row"></div>
+    <div class="admin-toolbar">
+      <input id="numberSearch" placeholder="Search number..." />
+      <select id="statusFilter">
+        <option value="all">All statuses</option>
+        <option value="free">free</option>
+        <option value="reserved">reserved</option>
+        <option value="sold">sold</option>
+      </select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Number</th>
+            <th>Status</th>
+            <th>User</th>
+            <th>Reserved Until</th>
+          </tr>
+        </thead>
+        <tbody id="numbersTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

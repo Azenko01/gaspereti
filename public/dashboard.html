@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Track your owned GASPERETY numbers, reservations, and payments." />
+  <title>Dashboard | GASPERETY</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <div class="brand">GASPERETY</div>
+      <div class="nav-links">
+        <a href="/numbers.html">Reserve</a>
+        <button id="logoutBtn" class="btn">Logout</button>
+      </div>
+    </nav>
+    <section class="section">
+      <h1>USER DASHBOARD</h1>
+      <p class="muted">Signed in as <span id="userEmail">...</span></p>
+      <p id="paymentStatus" class="pill"></p>
+      <div id="ownedNumbers" class="row"></div>
+    </section>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
